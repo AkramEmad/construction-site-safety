@@ -1,0 +1,7178 @@
+[
+  {
+    "timestamp": "2025-11-30 18:16:57",
+    "person": {
+      "bbox": [
+        102.02569580078125,
+        341.96124267578125,
+        634.9913940429688,
+        480.0
+      ],
+      "confidence": 0.39228105545043945
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:16:58",
+    "person": {
+      "bbox": [
+        5.70391845703125,
+        353.8437194824219,
+        639.2557373046875,
+        479.9537658691406
+      ],
+      "confidence": 0.4445805549621582
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:16:58",
+    "person": {
+      "bbox": [
+        55.94921875,
+        330.09185791015625,
+        637.168701171875,
+        480.0
+      ],
+      "confidence": 0.2877647280693054
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:04",
+    "person": {
+      "bbox": [
+        2.16387939453125,
+        361.17266845703125,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.7481275796890259
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:05",
+    "person": {
+      "bbox": [
+        0.0,
+        332.8079528808594,
+        638.5236206054688,
+        480.0
+      ],
+      "confidence": 0.5884202718734741
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:05",
+    "person": {
+      "bbox": [
+        0.854736328125,
+        184.29443359375,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.6863306760787964
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:05",
+    "person": {
+      "bbox": [
+        19.49066162109375,
+        8.191375732421875,
+        639.999755859375,
+        479.5341491699219
+      ],
+      "confidence": 0.8744115829467773
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:06",
+    "person": {
+      "bbox": [
+        29.99884033203125,
+        0.0,
+        639.6497192382812,
+        480.0
+      ],
+      "confidence": 0.9077203869819641
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:06",
+    "person": {
+      "bbox": [
+        2.3084716796875,
+        0.0,
+        636.330810546875,
+        480.0
+      ],
+      "confidence": 0.8929116129875183
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:06",
+    "person": {
+      "bbox": [
+        4.86767578125,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9219895005226135
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:07",
+    "person": {
+      "bbox": [
+        3.67974853515625,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9015451669692993
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:07",
+    "person": {
+      "bbox": [
+        7.0323486328125,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9312747120857239
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:07",
+    "person": {
+      "bbox": [
+        5.4005126953125,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.8518457412719727
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:08",
+    "person": {
+      "bbox": [
+        5.0008544921875,
+        12.230072021484375,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9111214876174927
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:08",
+    "person": {
+      "bbox": [
+        6.791259765625,
+        16.84564208984375,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9105885624885559
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:08",
+    "person": {
+      "bbox": [
+        3.44189453125,
+        3.014739990234375,
+        640.0,
+        479.3146057128906
+      ],
+      "confidence": 0.8970782160758972
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:09",
+    "person": {
+      "bbox": [
+        8.43853759765625,
+        70.26190185546875,
+        639.9685668945312,
+        480.0
+      ],
+      "confidence": 0.8532574772834778
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:09",
+    "person": {
+      "bbox": [
+        6.63714599609375,
+        73.441650390625,
+        639.6124877929688,
+        480.0
+      ],
+      "confidence": 0.8742396831512451
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:09",
+    "person": {
+      "bbox": [
+        7.27520751953125,
+        86.4747314453125,
+        640.0,
+        479.89105224609375
+      ],
+      "confidence": 0.8638626933097839
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:10",
+    "person": {
+      "bbox": [
+        7.7769775390625,
+        82.87164306640625,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.8516952395439148
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:10",
+    "person": {
+      "bbox": [
+        8.32513427734375,
+        79.83770751953125,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.8436464667320251
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:10",
+    "person": {
+      "bbox": [
+        9.3887939453125,
+        84.450927734375,
+        638.6436157226562,
+        479.94775390625
+      ],
+      "confidence": 0.840066134929657
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:11",
+    "person": {
+      "bbox": [
+        5.767333984375,
+        80.35708618164062,
+        638.533447265625,
+        479.6764831542969
+      ],
+      "confidence": 0.8183647990226746
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:11",
+    "person": {
+      "bbox": [
+        4.681396484375,
+        83.66912841796875,
+        634.0031127929688,
+        479.29022216796875
+      ],
+      "confidence": 0.8552910089492798
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:11",
+    "person": {
+      "bbox": [
+        4.53662109375,
+        81.41346740722656,
+        633.92041015625,
+        480.0
+      ],
+      "confidence": 0.8772753477096558
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:11",
+    "person": {
+      "bbox": [
+        2.5797119140625,
+        76.63783264160156,
+        634.6810302734375,
+        480.0
+      ],
+      "confidence": 0.8775636553764343
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:12",
+    "person": {
+      "bbox": [
+        3.47686767578125,
+        77.16217041015625,
+        632.36767578125,
+        480.0
+      ],
+      "confidence": 0.8485704660415649
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:13",
+    "person": {
+      "bbox": [
+        7.16973876953125,
+        80.02392578125,
+        633.0274047851562,
+        479.65875244140625
+      ],
+      "confidence": 0.8728780150413513
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:14",
+    "person": {
+      "bbox": [
+        10.448486328125,
+        54.60137939453125,
+        639.233154296875,
+        479.64178466796875
+      ],
+      "confidence": 0.8458640575408936
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:16",
+    "person": {
+      "bbox": [
+        7.703125,
+        64.2322998046875,
+        638.2431640625,
+        479.904541015625
+      ],
+      "confidence": 0.8229423761367798
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:16",
+    "person": {
+      "bbox": [
+        7.02532958984375,
+        75.7713623046875,
+        640.0,
+        479.716064453125
+      ],
+      "confidence": 0.8553920388221741
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:17",
+    "person": {
+      "bbox": [
+        8.3941650390625,
+        61.93121337890625,
+        640.0,
+        479.78704833984375
+      ],
+      "confidence": 0.8610742092132568
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:18",
+    "person": {
+      "bbox": [
+        6.98236083984375,
+        64.96560668945312,
+        640.0,
+        479.7185363769531
+      ],
+      "confidence": 0.8681514263153076
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:18",
+    "person": {
+      "bbox": [
+        7.57574462890625,
+        71.98399353027344,
+        638.9529418945312,
+        479.9326171875
+      ],
+      "confidence": 0.8438760638237
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:19",
+    "person": {
+      "bbox": [
+        8.89013671875,
+        70.30316162109375,
+        640.0,
+        479.493408203125
+      ],
+      "confidence": 0.8537588119506836
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:19",
+    "person": {
+      "bbox": [
+        6.47625732421875,
+        66.24003601074219,
+        640.0,
+        479.60418701171875
+      ],
+      "confidence": 0.8511946797370911
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:19",
+    "person": {
+      "bbox": [
+        7.7457275390625,
+        80.112548828125,
+        640.0,
+        479.9840087890625
+      ],
+      "confidence": 0.8588459491729736
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:20",
+    "person": {
+      "bbox": [
+        6.891845703125,
+        70.68157958984375,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.8618656396865845
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:17:20",
+    "person": {
+      "bbox": [
+        6.78973388671875,
+        68.1256103515625,
+        640.0,
+        479.65032958984375
+      ],
+      "confidence": 0.8353809118270874
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:19:29",
+    "person": {
+      "bbox": [
+        5.0943603515625,
+        124.40731811523438,
+        639.55859375,
+        479.5812683105469
+      ],
+      "confidence": 0.8283817768096924
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-11-30 18:19:34",
+    "person": {
+      "bbox": [
+        4.97821044921875,
+        30.261322021484375,
+        640.0,
+        478.49932861328125
+      ],
+      "confidence": 0.8842506408691406
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:08:50",
+    "person": {
+      "bbox": [
+        11.111572265625,
+        0.0,
+        1272.6983642578125,
+        720.0
+      ],
+      "confidence": 0.9028822779655457
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:08:55",
+    "person": {
+      "bbox": [
+        9.7705078125,
+        0.0,
+        1272.172119140625,
+        719.5296630859375
+      ],
+      "confidence": 0.9249330163002014
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:09:01",
+    "person": {
+      "bbox": [
+        24.921142578125,
+        0.0,
+        1272.092041015625,
+        719.0760498046875
+      ],
+      "confidence": 0.9247199296951294
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:09:10",
+    "person": {
+      "bbox": [
+        32.022705078125,
+        0.422607421875,
+        1272.270751953125,
+        718.8524169921875
+      ],
+      "confidence": 0.9024879932403564
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:09:18",
+    "person": {
+      "bbox": [
+        10.7490234375,
+        0.0,
+        1278.916259765625,
+        719.0262451171875
+      ],
+      "confidence": 0.9444449543952942
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:09:23",
+    "person": {
+      "bbox": [
+        13.466552734375,
+        0.0,
+        1279.708740234375,
+        718.593017578125
+      ],
+      "confidence": 0.9465157985687256
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:09:28",
+    "person": {
+      "bbox": [
+        121.41845703125,
+        0.0296630859375,
+        1280.0,
+        718.6334228515625
+      ],
+      "confidence": 0.8955482840538025
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:09:33",
+    "person": {
+      "bbox": [
+        19.7403564453125,
+        0.341796875,
+        1274.401611328125,
+        717.8892822265625
+      ],
+      "confidence": 0.928613007068634
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:09:38",
+    "person": {
+      "bbox": [
+        30.0758056640625,
+        0.0,
+        1271.2967529296875,
+        718.4564208984375
+      ],
+      "confidence": 0.9195976257324219
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:09:43",
+    "person": {
+      "bbox": [
+        20.2623291015625,
+        0.0,
+        1274.558349609375,
+        718.0966186523438
+      ],
+      "confidence": 0.9100830554962158
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:09:48",
+    "person": {
+      "bbox": [
+        27.9735107421875,
+        0.0,
+        1272.0225830078125,
+        718.3363037109375
+      ],
+      "confidence": 0.8787152171134949
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:09:53",
+    "person": {
+      "bbox": [
+        21.7418212890625,
+        0.0,
+        1271.4892578125,
+        719.1187744140625
+      ],
+      "confidence": 0.9041670560836792
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:09:58",
+    "person": {
+      "bbox": [
+        37.237548828125,
+        0.0,
+        1272.3720703125,
+        718.508056640625
+      ],
+      "confidence": 0.8882595896720886
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:10:03",
+    "person": {
+      "bbox": [
+        36.126953125,
+        0.0,
+        1271.849853515625,
+        718.6749877929688
+      ],
+      "confidence": 0.8619886636734009
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:10:08",
+    "person": {
+      "bbox": [
+        28.56689453125,
+        0.0,
+        1271.867431640625,
+        719.0777587890625
+      ],
+      "confidence": 0.9026833772659302
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:10:14",
+    "person": {
+      "bbox": [
+        21.260498046875,
+        0.0,
+        1272.302978515625,
+        720.0
+      ],
+      "confidence": 0.9474954009056091
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:10:19",
+    "person": {
+      "bbox": [
+        15.34716796875,
+        0.0,
+        1280.0,
+        719.4779052734375
+      ],
+      "confidence": 0.9450461864471436
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:10:24",
+    "person": {
+      "bbox": [
+        20.720703125,
+        0.0,
+        1272.5693359375,
+        718.6947021484375
+      ],
+      "confidence": 0.9081949591636658
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:10:29",
+    "person": {
+      "bbox": [
+        16.078369140625,
+        0.0,
+        1273.1240234375,
+        719.2227783203125
+      ],
+      "confidence": 0.926108181476593
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:11:06",
+    "person": {
+      "bbox": [
+        24.8740234375,
+        0.0,
+        1274.03173828125,
+        719.6036987304688
+      ],
+      "confidence": 0.9119608402252197
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:11:11",
+    "person": {
+      "bbox": [
+        15.2069091796875,
+        0.0,
+        1275.1563720703125,
+        720.0
+      ],
+      "confidence": 0.9110230207443237
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:11:16",
+    "person": {
+      "bbox": [
+        18.3126220703125,
+        0.0,
+        1275.5816650390625,
+        719.8282470703125
+      ],
+      "confidence": 0.9240161180496216
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:11:22",
+    "person": {
+      "bbox": [
+        15.611328125,
+        0.0,
+        1275.03369140625,
+        719.4441528320312
+      ],
+      "confidence": 0.917008638381958
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:11:27",
+    "person": {
+      "bbox": [
+        21.6015625,
+        0.021240234375,
+        1273.812744140625,
+        719.204345703125
+      ],
+      "confidence": 0.9286406636238098
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:11:32",
+    "person": {
+      "bbox": [
+        13.9482421875,
+        0.0,
+        1278.264404296875,
+        719.7261962890625
+      ],
+      "confidence": 0.9564089179039001
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:11:37",
+    "person": {
+      "bbox": [
+        24.809326171875,
+        52.18768310546875,
+        1260.8564453125,
+        720.0
+      ],
+      "confidence": 0.8881028890609741
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:11:42",
+    "person": {
+      "bbox": [
+        11.004638671875,
+        10.1585693359375,
+        1264.02783203125,
+        719.866455078125
+      ],
+      "confidence": 0.9420512914657593
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:11:47",
+    "person": {
+      "bbox": [
+        26.91064453125,
+        4.573974609375,
+        1277.94140625,
+        720.0
+      ],
+      "confidence": 0.8060760498046875
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:11:47",
+    "person": {
+      "bbox": [
+        203.4449462890625,
+        7.22027587890625,
+        1059.962890625,
+        720.0
+      ],
+      "confidence": 0.4207153618335724
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:11:52",
+    "person": {
+      "bbox": [
+        63.0775146484375,
+        4.78790283203125,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.8221295475959778
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:11:57",
+    "person": {
+      "bbox": [
+        62.0804443359375,
+        3.10089111328125,
+        1274.432373046875,
+        720.0
+      ],
+      "confidence": 0.821099042892456
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:02",
+    "person": {
+      "bbox": [
+        51.9405517578125,
+        3.73681640625,
+        1268.261474609375,
+        720.0
+      ],
+      "confidence": 0.8644484877586365
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:07",
+    "person": {
+      "bbox": [
+        42.9112548828125,
+        3.5455322265625,
+        1262.6221923828125,
+        720.0
+      ],
+      "confidence": 0.8700547218322754
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:13",
+    "person": {
+      "bbox": [
+        34.898193359375,
+        1.71270751953125,
+        1267.5814208984375,
+        719.3307495117188
+      ],
+      "confidence": 0.9378321170806885
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:18",
+    "person": {
+      "bbox": [
+        149.118408203125,
+        0.44390869140625,
+        1267.9361572265625,
+        718.7557373046875
+      ],
+      "confidence": 0.8859597444534302
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:23",
+    "person": {
+      "bbox": [
+        143.0711669921875,
+        2.28765869140625,
+        1270.0185546875,
+        719.40234375
+      ],
+      "confidence": 0.9054065346717834
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:28",
+    "person": {
+      "bbox": [
+        11.48828125,
+        0.90521240234375,
+        1279.55859375,
+        720.0
+      ],
+      "confidence": 0.8592042922973633
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:33",
+    "person": {
+      "bbox": [
+        115.998291015625,
+        0.0,
+        1265.052978515625,
+        720.0
+      ],
+      "confidence": 0.9304017424583435
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:38",
+    "person": {
+      "bbox": [
+        256.11328125,
+        0.0,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.8505244851112366
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:44",
+    "person": {
+      "bbox": [
+        275.8940124511719,
+        0.0,
+        1270.6982421875,
+        720.0
+      ],
+      "confidence": 0.8686292171478271
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:44",
+    "person": {
+      "bbox": [
+        173.18331909179688,
+        4.5443115234375,
+        507.8175354003906,
+        715.0147705078125
+      ],
+      "confidence": 0.5422078967094421
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:49",
+    "person": {
+      "bbox": [
+        211.61279296875,
+        0.0,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.9213659763336182
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:54",
+    "person": {
+      "bbox": [
+        209.423095703125,
+        0.0,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.9183502793312073
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:12:59",
+    "person": {
+      "bbox": [
+        273.9973449707031,
+        0.0,
+        1266.1005859375,
+        719.915771484375
+      ],
+      "confidence": 0.7765287160873413
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:13:04",
+    "person": {
+      "bbox": [
+        221.681640625,
+        0.0,
+        1257.702392578125,
+        719.46337890625
+      ],
+      "confidence": 0.8156850934028625
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:13:09",
+    "person": {
+      "bbox": [
+        192.4993896484375,
+        7.0037841796875,
+        1221.9351806640625,
+        719.5902099609375
+      ],
+      "confidence": 0.8584664463996887
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:13:14",
+    "person": {
+      "bbox": [
+        203.27880859375,
+        59.01153564453125,
+        1249.1253662109375,
+        717.0925903320312
+      ],
+      "confidence": 0.8600770235061646
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:13:19",
+    "person": {
+      "bbox": [
+        201.7332763671875,
+        1.2066650390625,
+        1252.37841796875,
+        719.1870727539062
+      ],
+      "confidence": 0.8778433799743652
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:13:24",
+    "person": {
+      "bbox": [
+        210.5472412109375,
+        21.76123046875,
+        1242.5399169921875,
+        718.7552490234375
+      ],
+      "confidence": 0.8902518153190613
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:13:29",
+    "person": {
+      "bbox": [
+        217.140869140625,
+        0.0,
+        1243.087646484375,
+        719.9220581054688
+      ],
+      "confidence": 0.894886314868927
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:13:34",
+    "person": {
+      "bbox": [
+        19.0379638671875,
+        0.0,
+        1280.0,
+        718.7381591796875
+      ],
+      "confidence": 0.9446833729743958
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:13:40",
+    "person": {
+      "bbox": [
+        16.96240234375,
+        0.31378173828125,
+        1280.0,
+        719.3455200195312
+      ],
+      "confidence": 0.935032308101654
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 11:13:45",
+    "person": {
+      "bbox": [
+        14.38671875,
+        0.09552001953125,
+        1280.0,
+        719.3931274414062
+      ],
+      "confidence": 0.9320222735404968
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:13:31",
+    "person": {
+      "bbox": [
+        106.7744140625,
+        21.3680419921875,
+        1277.441650390625,
+        719.7508544921875
+      ],
+      "confidence": 0.9061843156814575
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:13:36",
+    "person": {
+      "bbox": [
+        86.43896484375,
+        40.59588623046875,
+        1280.0,
+        719.6614379882812
+      ],
+      "confidence": 0.8965226411819458
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:13:41",
+    "person": {
+      "bbox": [
+        109.75439453125,
+        28.830810546875,
+        1275.030517578125,
+        719.774169921875
+      ],
+      "confidence": 0.9026896953582764
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:13:46",
+    "person": {
+      "bbox": [
+        165.845947265625,
+        67.804443359375,
+        1274.7138671875,
+        718.5936279296875
+      ],
+      "confidence": 0.8989399075508118
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:13:51",
+    "person": {
+      "bbox": [
+        155.8360595703125,
+        55.85699462890625,
+        1279.6636962890625,
+        718.7425537109375
+      ],
+      "confidence": 0.9071567058563232
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:13:56",
+    "person": {
+      "bbox": [
+        103.7171630859375,
+        58.9814453125,
+        1279.1304931640625,
+        718.7467041015625
+      ],
+      "confidence": 0.9106258749961853
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:14:01",
+    "person": {
+      "bbox": [
+        161.19189453125,
+        13.3411865234375,
+        1271.35546875,
+        719.5453491210938
+      ],
+      "confidence": 0.9186415076255798
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:14:06",
+    "person": {
+      "bbox": [
+        31.7034912109375,
+        119.6573486328125,
+        1268.1998291015625,
+        720.0
+      ],
+      "confidence": 0.8807039260864258
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:14:11",
+    "person": {
+      "bbox": [
+        77.6456298828125,
+        48.50225830078125,
+        1277.7325439453125,
+        718.3912353515625
+      ],
+      "confidence": 0.8898701071739197
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:14:16",
+    "person": {
+      "bbox": [
+        18.1376953125,
+        87.30218505859375,
+        1279.32275390625,
+        719.6982421875
+      ],
+      "confidence": 0.8900718092918396
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:14:21",
+    "person": {
+      "bbox": [
+        20.642333984375,
+        57.0831298828125,
+        1280.0,
+        717.626708984375
+      ],
+      "confidence": 0.9004360437393188
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:14:26",
+    "person": {
+      "bbox": [
+        62.8734130859375,
+        52.9520263671875,
+        1278.977294921875,
+        718.5026245117188
+      ],
+      "confidence": 0.9085994362831116
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-15 12:14:32",
+    "person": {
+      "bbox": [
+        84.6129150390625,
+        57.68328857421875,
+        1279.2406005859375,
+        717.200439453125
+      ],
+      "confidence": 0.8785520195960999
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-19 09:02:51",
+    "person": {
+      "bbox": [
+        24.953125,
+        22.0594482421875,
+        1272.5009765625,
+        720.0
+      ],
+      "confidence": 0.9297455549240112
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-19 09:02:56",
+    "person": {
+      "bbox": [
+        59.5498046875,
+        15.9287109375,
+        1276.2359619140625,
+        720.0
+      ],
+      "confidence": 0.900236964225769
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-19 09:03:01",
+    "person": {
+      "bbox": [
+        30.8526611328125,
+        25.5263671875,
+        1267.9052734375,
+        719.6923828125
+      ],
+      "confidence": 0.9107022881507874
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-19 09:03:07",
+    "person": {
+      "bbox": [
+        33.6290283203125,
+        25.07183837890625,
+        1274.56591796875,
+        718.24365234375
+      ],
+      "confidence": 0.9163665175437927
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:14:34",
+    "person": {
+      "bbox": [
+        13.2047119140625,
+        0.5760498046875,
+        748.8538818359375,
+        720.0
+      ],
+      "confidence": 0.6783813834190369
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:14:34",
+    "person": {
+      "bbox": [
+        749.935546875,
+        1.383544921875,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.4531145691871643
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:14:39",
+    "person": {
+      "bbox": [
+        27.28076171875,
+        0.4136962890625,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.9821695685386658
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:14:44",
+    "person": {
+      "bbox": [
+        25.73681640625,
+        0.37091064453125,
+        1279.5439453125,
+        720.0
+      ],
+      "confidence": 0.9768792986869812
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:14:49",
+    "person": {
+      "bbox": [
+        22.9041748046875,
+        0.0,
+        1228.6109619140625,
+        719.7323608398438
+      ],
+      "confidence": 0.9007224440574646
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:14:54",
+    "person": {
+      "bbox": [
+        136.820556640625,
+        0.501708984375,
+        1278.875,
+        719.043701171875
+      ],
+      "confidence": 0.914818525314331
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:14:59",
+    "person": {
+      "bbox": [
+        156.6319580078125,
+        0.35546875,
+        1280.0,
+        713.7529296875
+      ],
+      "confidence": 0.8992053270339966
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:15:04",
+    "person": {
+      "bbox": [
+        244.504150390625,
+        2.16436767578125,
+        1275.24267578125,
+        718.551513671875
+      ],
+      "confidence": 0.8507187962532043
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:15:09",
+    "person": {
+      "bbox": [
+        69.3885498046875,
+        0.45587158203125,
+        1245.8770751953125,
+        717.005126953125
+      ],
+      "confidence": 0.9179234504699707
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:15:14",
+    "person": {
+      "bbox": [
+        124.2498779296875,
+        0.0,
+        1251.685791015625,
+        714.479248046875
+      ],
+      "confidence": 0.9358903765678406
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:15:20",
+    "person": {
+      "bbox": [
+        24.3621826171875,
+        0.0,
+        1250.748291015625,
+        720.0
+      ],
+      "confidence": 0.9161658883094788
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:15:25",
+    "person": {
+      "bbox": [
+        41.951416015625,
+        0.2449951171875,
+        1274.9453125,
+        720.0
+      ],
+      "confidence": 0.9113684296607971
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:15:30",
+    "person": {
+      "bbox": [
+        224.55908203125,
+        0.99853515625,
+        1275.725341796875,
+        719.321044921875
+      ],
+      "confidence": 0.9175543189048767
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:15:35",
+    "person": {
+      "bbox": [
+        89.8251953125,
+        0.3060302734375,
+        1244.322998046875,
+        720.0
+      ],
+      "confidence": 0.4074295163154602
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:15:40",
+    "person": {
+      "bbox": [
+        178.498779296875,
+        0.5206298828125,
+        1274.47021484375,
+        714.56494140625
+      ],
+      "confidence": 0.9463591575622559
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:15:45",
+    "person": {
+      "bbox": [
+        103.9207763671875,
+        0.0,
+        1277.419189453125,
+        719.5093994140625
+      ],
+      "confidence": 0.6630231738090515
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:15:50",
+    "person": {
+      "bbox": [
+        175.2005615234375,
+        0.0,
+        1280.0,
+        719.1524658203125
+      ],
+      "confidence": 0.928825855255127
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:15:55",
+    "person": {
+      "bbox": [
+        56.202392578125,
+        0.0,
+        1280.0,
+        713.2496337890625
+      ],
+      "confidence": 0.8872438669204712
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:16:01",
+    "person": {
+      "bbox": [
+        63.399658203125,
+        1.46795654296875,
+        1280.0,
+        717.4315185546875
+      ],
+      "confidence": 0.9092732071876526
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:16:06",
+    "person": {
+      "bbox": [
+        53.1983642578125,
+        0.85833740234375,
+        1280.0,
+        719.7939453125
+      ],
+      "confidence": 0.9321026802062988
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:16:11",
+    "person": {
+      "bbox": [
+        80.4044189453125,
+        0.40118408203125,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.9081470370292664
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:16:16",
+    "person": {
+      "bbox": [
+        78.8045654296875,
+        0.51025390625,
+        1277.9141845703125,
+        720.0
+      ],
+      "confidence": 0.9515733122825623
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:16:21",
+    "person": {
+      "bbox": [
+        122.761474609375,
+        0.688720703125,
+        1280.0,
+        719.9898681640625
+      ],
+      "confidence": 0.9564135670661926
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:16:26",
+    "person": {
+      "bbox": [
+        81.9873046875,
+        0.34033203125,
+        1280.0,
+        717.311279296875
+      ],
+      "confidence": 0.9542741775512695
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:16:31",
+    "person": {
+      "bbox": [
+        83.2012939453125,
+        0.0054931640625,
+        1276.4913330078125,
+        720.0
+      ],
+      "confidence": 0.9285128712654114
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:16:36",
+    "person": {
+      "bbox": [
+        57.3321533203125,
+        0.0772705078125,
+        1266.14697265625,
+        716.577392578125
+      ],
+      "confidence": 0.9627095460891724
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:16:41",
+    "person": {
+      "bbox": [
+        100.1949462890625,
+        0.1328125,
+        1273.911865234375,
+        716.659912109375
+      ],
+      "confidence": 0.9646939039230347
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:16:46",
+    "person": {
+      "bbox": [
+        67.767578125,
+        0.95556640625,
+        1260.320068359375,
+        720.0
+      ],
+      "confidence": 0.8964171409606934
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:16:51",
+    "person": {
+      "bbox": [
+        48.6083984375,
+        0.1788330078125,
+        1280.0,
+        718.8660888671875
+      ],
+      "confidence": 0.9695011973381042
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:16:56",
+    "person": {
+      "bbox": [
+        18.9791259765625,
+        0.33258056640625,
+        1274.752197265625,
+        720.0
+      ],
+      "confidence": 0.6971745491027832
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:01",
+    "person": {
+      "bbox": [
+        166.48709106445312,
+        1.20440673828125,
+        1158.736572265625,
+        720.0
+      ],
+      "confidence": 0.29900503158569336
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:06",
+    "person": {
+      "bbox": [
+        10.1253662109375,
+        0.0,
+        1278.6275634765625,
+        720.0
+      ],
+      "confidence": 0.576154351234436
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:13",
+    "person": {
+      "bbox": [
+        0.0840301513671875,
+        35.08392333984375,
+        133.68348693847656,
+        712.8309326171875
+      ],
+      "confidence": 0.2560170888900757
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:18",
+    "person": {
+      "bbox": [
+        0.07476806640625,
+        30.25518798828125,
+        140.94146728515625,
+        708.6088256835938
+      ],
+      "confidence": 0.5012548565864563
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:23",
+    "person": {
+      "bbox": [
+        11.4091796875,
+        0.0,
+        1278.6591796875,
+        719.82666015625
+      ],
+      "confidence": 0.9554703235626221
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:28",
+    "person": {
+      "bbox": [
+        7.512939453125,
+        0.0,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.9625252485275269
+    },
+    "ppe_status": {
+      "Hardhat": true,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": true,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:33",
+    "person": {
+      "bbox": [
+        1.540283203125,
+        0.36590576171875,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.6090231537818909
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:38",
+    "person": {
+      "bbox": [
+        1137.02783203125,
+        0.45489501953125,
+        1279.861328125,
+        720.0
+      ],
+      "confidence": 0.3644216060638428
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:43",
+    "person": {
+      "bbox": [
+        21.2203369140625,
+        0.0,
+        1278.7723388671875,
+        720.0
+      ],
+      "confidence": 0.9478068351745605
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:49",
+    "person": {
+      "bbox": [
+        28.966552734375,
+        0.81549072265625,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.46223631501197815
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:54",
+    "person": {
+      "bbox": [
+        1188.8175048828125,
+        0.0,
+        1279.9342041015625,
+        720.0
+      ],
+      "confidence": 0.27160394191741943
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:59",
+    "person": {
+      "bbox": [
+        31.513671875,
+        1.160888671875,
+        1274.634521484375,
+        720.0
+      ],
+      "confidence": 0.9658451080322266
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:17:59",
+    "person": {
+      "bbox": [
+        0.07527923583984375,
+        0.0,
+        90.6207504272461,
+        720.0
+      ],
+      "confidence": 0.29243597388267517
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:18:04",
+    "person": {
+      "bbox": [
+        21.3544921875,
+        1.00103759765625,
+        1267.240478515625,
+        674.9822387695312
+      ],
+      "confidence": 0.9376996159553528
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:18:10",
+    "person": {
+      "bbox": [
+        1.989990234375,
+        0.32623291015625,
+        1276.654296875,
+        720.0
+      ],
+      "confidence": 0.8799291849136353
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:18:15",
+    "person": {
+      "bbox": [
+        0.0,
+        1.54327392578125,
+        1198.2607421875,
+        720.0
+      ],
+      "confidence": 0.29362210631370544
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:18:20",
+    "person": {
+      "bbox": [
+        18.2430419921875,
+        0.0,
+        1280.0,
+        719.99951171875
+      ],
+      "confidence": 0.9585254192352295
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:18:25",
+    "person": {
+      "bbox": [
+        0.0,
+        0.0,
+        1267.9488525390625,
+        720.0
+      ],
+      "confidence": 0.9220342636108398
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:18:30",
+    "person": {
+      "bbox": [
+        18.718994140625,
+        0.0,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.969173789024353
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:18:36",
+    "person": {
+      "bbox": [
+        149.60595703125,
+        0.0,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.9704609513282776
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:18:41",
+    "person": {
+      "bbox": [
+        131.2962646484375,
+        0.402587890625,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.9673457741737366
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:18:46",
+    "person": {
+      "bbox": [
+        160.54443359375,
+        1.733154296875,
+        1279.697509765625,
+        719.2532958984375
+      ],
+      "confidence": 0.939582347869873
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:18:51",
+    "person": {
+      "bbox": [
+        144.7880859375,
+        2.25384521484375,
+        1273.640625,
+        719.0079345703125
+      ],
+      "confidence": 0.9458791613578796
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:18:56",
+    "person": {
+      "bbox": [
+        175.129150390625,
+        2.03826904296875,
+        1265.46630859375,
+        719.5147094726562
+      ],
+      "confidence": 0.9549106955528259
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:01",
+    "person": {
+      "bbox": [
+        27.219970703125,
+        0.0,
+        1276.1103515625,
+        719.822998046875
+      ],
+      "confidence": 0.9576433300971985
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:06",
+    "person": {
+      "bbox": [
+        7.1015625,
+        0.089599609375,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.9805402159690857
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:11",
+    "person": {
+      "bbox": [
+        0.0,
+        1.3272705078125,
+        1271.85888671875,
+        720.0
+      ],
+      "confidence": 0.9462668299674988
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:16",
+    "person": {
+      "bbox": [
+        12.5540771484375,
+        0.0,
+        1280.0,
+        710.36083984375
+      ],
+      "confidence": 0.8465555906295776
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:22",
+    "person": {
+      "bbox": [
+        6.6126708984375,
+        3.93365478515625,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.46271568536758423
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:27",
+    "person": {
+      "bbox": [
+        4.2630615234375,
+        0.2091064453125,
+        1280.0,
+        719.6248779296875
+      ],
+      "confidence": 0.644991934299469
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:32",
+    "person": {
+      "bbox": [
+        0.0,
+        1.2247314453125,
+        1280.0,
+        719.0413818359375
+      ],
+      "confidence": 0.533389687538147
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:37",
+    "person": {
+      "bbox": [
+        6.9434814453125,
+        0.47821044921875,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.5716724395751953
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:42",
+    "person": {
+      "bbox": [
+        6.3212890625,
+        0.22174072265625,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.974653422832489
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:47",
+    "person": {
+      "bbox": [
+        11.8050537109375,
+        0.0,
+        1280.0,
+        719.9808349609375
+      ],
+      "confidence": 0.9765719771385193
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:52",
+    "person": {
+      "bbox": [
+        0.0,
+        0.0,
+        915.9384765625,
+        719.9022216796875
+      ],
+      "confidence": 0.9621790647506714
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:52",
+    "person": {
+      "bbox": [
+        912.9244384765625,
+        0.7974853515625,
+        1280.0,
+        715.8438720703125
+      ],
+      "confidence": 0.9363227486610413
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:19:57",
+    "person": {
+      "bbox": [
+        9.6544189453125,
+        0.0,
+        1269.794189453125,
+        714.0283813476562
+      ],
+      "confidence": 0.9419209957122803
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:20:02",
+    "person": {
+      "bbox": [
+        0.0,
+        0.0,
+        1270.628173828125,
+        720.0
+      ],
+      "confidence": 0.6018122434616089
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:20:07",
+    "person": {
+      "bbox": [
+        53.3104248046875,
+        0.0,
+        1273.470458984375,
+        720.0
+      ],
+      "confidence": 0.9219257831573486
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:20:12",
+    "person": {
+      "bbox": [
+        5.0018310546875,
+        0.0,
+        1259.4627685546875,
+        720.0
+      ],
+      "confidence": 0.927911639213562
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:20:12",
+    "person": {
+      "bbox": [
+        902.5318603515625,
+        0.0,
+        1279.9967041015625,
+        718.4512329101562
+      ],
+      "confidence": 0.6105126738548279
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:20:12",
+    "person": {
+      "bbox": [
+        1031.693359375,
+        0.0,
+        1280.0,
+        719.3612060546875
+      ],
+      "confidence": 0.3163925111293793
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:33:50",
+    "person": {
+      "bbox": [
+        8.8944091796875,
+        0.0,
+        1274.5283203125,
+        720.0
+      ],
+      "confidence": 0.8874229788780212
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:33:55",
+    "person": {
+      "bbox": [
+        0.158203125,
+        0.0,
+        1280.0,
+        712.4739379882812
+      ],
+      "confidence": 0.7388180494308472
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:01",
+    "person": {
+      "bbox": [
+        1.6776123046875,
+        0.17242431640625,
+        1275.41796875,
+        720.0
+      ],
+      "confidence": 0.9463139176368713
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": true,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:06",
+    "person": {
+      "bbox": [
+        4.3426513671875,
+        1.87921142578125,
+        1267.4261474609375,
+        720.0
+      ],
+      "confidence": 0.9417965412139893
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:11",
+    "person": {
+      "bbox": [
+        0.0,
+        12.0789794921875,
+        1253.578125,
+        720.0
+      ],
+      "confidence": 0.9286767244338989
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:16",
+    "person": {
+      "bbox": [
+        0.0,
+        0.0,
+        1278.1282958984375,
+        720.0
+      ],
+      "confidence": 0.501293420791626
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:24",
+    "person": {
+      "bbox": [
+        8.219970703125,
+        0.0,
+        1280.0,
+        718.9581298828125
+      ],
+      "confidence": 0.8319252133369446
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:24",
+    "person": {
+      "bbox": [
+        0.06134033203125,
+        11.173583984375,
+        486.92987060546875,
+        720.0
+      ],
+      "confidence": 0.3108097016811371
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:29",
+    "person": {
+      "bbox": [
+        21.562744140625,
+        0.0,
+        1268.41943359375,
+        720.0
+      ],
+      "confidence": 0.8937879204750061
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:29",
+    "person": {
+      "bbox": [
+        889.201416015625,
+        0.0,
+        1280.0,
+        718.4638671875
+      ],
+      "confidence": 0.27160608768463135
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:34",
+    "person": {
+      "bbox": [
+        11.040771484375,
+        39.47711181640625,
+        1262.068359375,
+        718.2196655273438
+      ],
+      "confidence": 0.8831959962844849
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:39",
+    "person": {
+      "bbox": [
+        0.0,
+        49.93115234375,
+        1178.210205078125,
+        718.3011474609375
+      ],
+      "confidence": 0.8588528037071228
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:44",
+    "person": {
+      "bbox": [
+        11.505126953125,
+        0.3311767578125,
+        1273.198486328125,
+        720.0
+      ],
+      "confidence": 0.9306168556213379
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:49",
+    "person": {
+      "bbox": [
+        17.400634765625,
+        3.123046875,
+        1239.269775390625,
+        720.0
+      ],
+      "confidence": 0.8758203983306885
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:54",
+    "person": {
+      "bbox": [
+        0.0,
+        0.9522705078125,
+        289.68231201171875,
+        718.6861572265625
+      ],
+      "confidence": 0.7923754453659058
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:54",
+    "person": {
+      "bbox": [
+        174.5484619140625,
+        53.05517578125,
+        1273.2921142578125,
+        717.2723388671875
+      ],
+      "confidence": 0.7753303647041321
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:34:59",
+    "person": {
+      "bbox": [
+        18.4564208984375,
+        0.0,
+        1265.9552001953125,
+        716.1986083984375
+      ],
+      "confidence": 0.9219698309898376
+    },
+    "ppe_status": {
+      "Hardhat": true,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:04",
+    "person": {
+      "bbox": [
+        76.0,
+        0.0,
+        1268.80712890625,
+        720.0
+      ],
+      "confidence": 0.8403144478797913
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:10",
+    "person": {
+      "bbox": [
+        19.417724609375,
+        0.0,
+        1277.878173828125,
+        719.306884765625
+      ],
+      "confidence": 0.8747817277908325
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:10",
+    "person": {
+      "bbox": [
+        597.788818359375,
+        0.95867919921875,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.5786283016204834
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:15",
+    "person": {
+      "bbox": [
+        53.419677734375,
+        0.0,
+        1262.11767578125,
+        720.0
+      ],
+      "confidence": 0.8637478947639465
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:20",
+    "person": {
+      "bbox": [
+        7.3758544921875,
+        0.0,
+        1276.2987060546875,
+        717.1025390625
+      ],
+      "confidence": 0.8785792589187622
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:25",
+    "person": {
+      "bbox": [
+        9.089111328125,
+        0.0,
+        1272.81494140625,
+        719.610107421875
+      ],
+      "confidence": 0.9256095886230469
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:30",
+    "person": {
+      "bbox": [
+        12.0958251953125,
+        0.0,
+        1273.236572265625,
+        720.0
+      ],
+      "confidence": 0.9293593168258667
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:35",
+    "person": {
+      "bbox": [
+        7.848388671875,
+        0.0,
+        1279.703857421875,
+        720.0
+      ],
+      "confidence": 0.9261630773544312
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:40",
+    "person": {
+      "bbox": [
+        0.0,
+        0.722412109375,
+        1253.662109375,
+        719.042236328125
+      ],
+      "confidence": 0.817416787147522
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": true,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:45",
+    "person": {
+      "bbox": [
+        412.9419250488281,
+        0.046142578125,
+        1256.96875,
+        720.0
+      ],
+      "confidence": 0.8983487486839294
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:45",
+    "person": {
+      "bbox": [
+        1065.06640625,
+        0.0,
+        1279.82177734375,
+        719.7057495117188
+      ],
+      "confidence": 0.4365660548210144
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:51",
+    "person": {
+      "bbox": [
+        4.257080078125,
+        0.0,
+        1273.85009765625,
+        718.5404052734375
+      ],
+      "confidence": 0.8883392810821533
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:56",
+    "person": {
+      "bbox": [
+        23.209716796875,
+        0.0726318359375,
+        1266.800048828125,
+        719.812744140625
+      ],
+      "confidence": 0.6320173144340515
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:35:56",
+    "person": {
+      "bbox": [
+        394.1116943359375,
+        0.611328125,
+        1273.5577392578125,
+        718.28076171875
+      ],
+      "confidence": 0.5807223320007324
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:01",
+    "person": {
+      "bbox": [
+        12.46923828125,
+        0.0,
+        1277.11962890625,
+        717.5521850585938
+      ],
+      "confidence": 0.898063600063324
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:07",
+    "person": {
+      "bbox": [
+        6.39404296875,
+        0.661865234375,
+        1265.3170166015625,
+        720.0
+      ],
+      "confidence": 0.8013273477554321
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:12",
+    "person": {
+      "bbox": [
+        4.7440185546875,
+        0.79266357421875,
+        1267.505126953125,
+        718.7950439453125
+      ],
+      "confidence": 0.7027973532676697
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:18",
+    "person": {
+      "bbox": [
+        70.9002685546875,
+        0.0,
+        1280.0,
+        717.6611328125
+      ],
+      "confidence": 0.9048367142677307
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:23",
+    "person": {
+      "bbox": [
+        53.4971923828125,
+        0.0,
+        1275.6666259765625,
+        720.0
+      ],
+      "confidence": 0.867280900478363
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:28",
+    "person": {
+      "bbox": [
+        3.931640625,
+        0.0,
+        1263.537841796875,
+        720.0
+      ],
+      "confidence": 0.9252179861068726
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:33",
+    "person": {
+      "bbox": [
+        0.0,
+        0.0,
+        1076.298828125,
+        720.0
+      ],
+      "confidence": 0.9253907799720764
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": true,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:38",
+    "person": {
+      "bbox": [
+        4.4903564453125,
+        0.0,
+        1271.656982421875,
+        719.2327270507812
+      ],
+      "confidence": 0.9415923953056335
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:43",
+    "person": {
+      "bbox": [
+        17.83056640625,
+        0.09112548828125,
+        1274.2506103515625,
+        720.0
+      ],
+      "confidence": 0.9533083438873291
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:49",
+    "person": {
+      "bbox": [
+        0.0,
+        3.9322509765625,
+        1165.498291015625,
+        720.0
+      ],
+      "confidence": 0.4548489451408386
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:49",
+    "person": {
+      "bbox": [
+        549.3175048828125,
+        0.74853515625,
+        1278.777587890625,
+        719.20263671875
+      ],
+      "confidence": 0.31899121403694153
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:54",
+    "person": {
+      "bbox": [
+        20.5936279296875,
+        8.49371337890625,
+        1251.0250244140625,
+        718.8312377929688
+      ],
+      "confidence": 0.8784322142601013
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:36:59",
+    "person": {
+      "bbox": [
+        23.2164306640625,
+        0.0,
+        1267.2744140625,
+        719.9541625976562
+      ],
+      "confidence": 0.9601678252220154
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:37:04",
+    "person": {
+      "bbox": [
+        27.976806640625,
+        0.0,
+        1247.9385986328125,
+        719.5934448242188
+      ],
+      "confidence": 0.9451771378517151
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:37:09",
+    "person": {
+      "bbox": [
+        17.8609619140625,
+        0.29522705078125,
+        1279.461669921875,
+        718.7373657226562
+      ],
+      "confidence": 0.9412283301353455
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:37:14",
+    "person": {
+      "bbox": [
+        54.525390625,
+        2.705322265625,
+        1274.301513671875,
+        715.791259765625
+      ],
+      "confidence": 0.40954968333244324
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:37:19",
+    "person": {
+      "bbox": [
+        7.1474609375,
+        0.69317626953125,
+        1273.353759765625,
+        718.0076904296875
+      ],
+      "confidence": 0.8637455701828003
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:37:24",
+    "person": {
+      "bbox": [
+        7.090576171875,
+        0.0,
+        1277.08935546875,
+        720.0
+      ],
+      "confidence": 0.9526447653770447
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:37:29",
+    "person": {
+      "bbox": [
+        4.93359375,
+        0.1492919921875,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.818597137928009
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:37:29",
+    "person": {
+      "bbox": [
+        0.05804443359375,
+        0.0,
+        156.63623046875,
+        720.0
+      ],
+      "confidence": 0.5618537664413452
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:37:34",
+    "person": {
+      "bbox": [
+        2.89794921875,
+        2.14178466796875,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.46828874945640564
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:37:39",
+    "person": {
+      "bbox": [
+        0.0,
+        0.0,
+        1279.014404296875,
+        720.0
+      ],
+      "confidence": 0.6570897698402405
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:37:45",
+    "person": {
+      "bbox": [
+        0.0,
+        1.22064208984375,
+        1271.292236328125,
+        720.0
+      ],
+      "confidence": 0.6770116686820984
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:37:52",
+    "person": {
+      "bbox": [
+        13.116943359375,
+        1.2227783203125,
+        1277.338134765625,
+        720.0
+      ],
+      "confidence": 0.8787251114845276
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:37:57",
+    "person": {
+      "bbox": [
+        0.0,
+        0.623046875,
+        1242.660888671875,
+        719.0751953125
+      ],
+      "confidence": 0.9277684092521667
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:38:02",
+    "person": {
+      "bbox": [
+        11.1728515625,
+        0.0,
+        1280.0,
+        719.1668090820312
+      ],
+      "confidence": 0.9675874710083008
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:38:09",
+    "person": {
+      "bbox": [
+        3.0927734375,
+        0.0,
+        1280.0,
+        717.70751953125
+      ],
+      "confidence": 0.8373420834541321
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:38:14",
+    "person": {
+      "bbox": [
+        13.634521484375,
+        0.0,
+        1272.856201171875,
+        719.2055053710938
+      ],
+      "confidence": 0.933027446269989
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:38:19",
+    "person": {
+      "bbox": [
+        0.0,
+        0.0,
+        1271.712890625,
+        720.0
+      ],
+      "confidence": 0.9172511100769043
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:38:24",
+    "person": {
+      "bbox": [
+        9.962890625,
+        0.0,
+        1270.3370361328125,
+        720.0
+      ],
+      "confidence": 0.9452453255653381
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:38:29",
+    "person": {
+      "bbox": [
+        7.223876953125,
+        0.3922119140625,
+        1269.81396484375,
+        720.0
+      ],
+      "confidence": 0.9575400352478027
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:38:35",
+    "person": {
+      "bbox": [
+        14.8638916015625,
+        0.0,
+        1267.1461181640625,
+        720.0
+      ],
+      "confidence": 0.5868822336196899
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": true,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": true,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:38:40",
+    "person": {
+      "bbox": [
+        6.922119140625,
+        0.0,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.6418522000312805
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:38:45",
+    "person": {
+      "bbox": [
+        571.3856201171875,
+        0.2724609375,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.9062764644622803
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:38:45",
+    "person": {
+      "bbox": [
+        268.758056640625,
+        0.0,
+        1280.0,
+        720.0
+      ],
+      "confidence": 0.6650564670562744
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:38:51",
+    "person": {
+      "bbox": [
+        93.1474609375,
+        0.0,
+        1278.898193359375,
+        720.0
+      ],
+      "confidence": 0.9437089562416077
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:38:56",
+    "person": {
+      "bbox": [
+        11.731689453125,
+        0.35858154296875,
+        1270.611572265625,
+        720.0
+      ],
+      "confidence": 0.9315381050109863
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:01",
+    "person": {
+      "bbox": [
+        3.4075927734375,
+        1.55718994140625,
+        1270.1943359375,
+        720.0
+      ],
+      "confidence": 0.9050207138061523
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:01",
+    "person": {
+      "bbox": [
+        0.0568389892578125,
+        122.88995361328125,
+        235.61752319335938,
+        720.0
+      ],
+      "confidence": 0.8766326308250427
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:28",
+    "person": {
+      "bbox": [
+        3.505615234375,
+        21.09088134765625,
+        719.53662109375,
+        718.865234375
+      ],
+      "confidence": 0.6727124452590942
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:28",
+    "person": {
+      "bbox": [
+        869.927001953125,
+        125.44097900390625,
+        1280.0,
+        718.8399658203125
+      ],
+      "confidence": 0.6713899374008179
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:33",
+    "person": {
+      "bbox": [
+        16.1533203125,
+        103.6011962890625,
+        1251.94580078125,
+        720.0
+      ],
+      "confidence": 0.8806373476982117
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:33",
+    "person": {
+      "bbox": [
+        0.0,
+        0.0,
+        166.41600036621094,
+        567.399658203125
+      ],
+      "confidence": 0.36686867475509644
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:38",
+    "person": {
+      "bbox": [
+        607.3043212890625,
+        144.55096435546875,
+        1279.78662109375,
+        719.6964111328125
+      ],
+      "confidence": 0.8658381700515747
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:38",
+    "person": {
+      "bbox": [
+        329.9429931640625,
+        143.4459228515625,
+        1256.1005859375,
+        719.3978271484375
+      ],
+      "confidence": 0.7132759094238281
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:38",
+    "person": {
+      "bbox": [
+        0.16851806640625,
+        77.97283935546875,
+        592.4181518554688,
+        720.0
+      ],
+      "confidence": 0.467343270778656
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:38",
+    "person": {
+      "bbox": [
+        0.0,
+        18.387451171875,
+        428.8728332519531,
+        718.706787109375
+      ],
+      "confidence": 0.2988266944885254
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:43",
+    "person": {
+      "bbox": [
+        13.404541015625,
+        124.22918701171875,
+        1265.715087890625,
+        718.4942016601562
+      ],
+      "confidence": 0.8318663239479065
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:43",
+    "person": {
+      "bbox": [
+        561.6279296875,
+        124.57159423828125,
+        1273.8658447265625,
+        719.2552490234375
+      ],
+      "confidence": 0.5468660593032837
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:48",
+    "person": {
+      "bbox": [
+        12.701416015625,
+        141.8697509765625,
+        1210.594970703125,
+        719.10205078125
+      ],
+      "confidence": 0.7670791149139404
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:53",
+    "person": {
+      "bbox": [
+        0.25030517578125,
+        2.4014892578125,
+        448.89410400390625,
+        719.1827392578125
+      ],
+      "confidence": 0.9021579027175903
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:54",
+    "person": {
+      "bbox": [
+        571.758544921875,
+        145.7613525390625,
+        1277.4814453125,
+        720.0
+      ],
+      "confidence": 0.7645704746246338
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:59",
+    "person": {
+      "bbox": [
+        423.32666015625,
+        154.74560546875,
+        1275.4056396484375,
+        720.0
+      ],
+      "confidence": 0.833694577217102
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:39:59",
+    "person": {
+      "bbox": [
+        285.79119873046875,
+        138.610595703125,
+        462.18267822265625,
+        560.6915893554688
+      ],
+      "confidence": 0.7852519750595093
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": false,
+      "NO-Safety Vest": false
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:40:04",
+    "person": {
+      "bbox": [
+        0.0,
+        62.1077880859375,
+        1256.7420654296875,
+        719.8941040039062
+      ],
+      "confidence": 0.8124533891677856
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:40:04",
+    "person": {
+      "bbox": [
+        301.13525390625,
+        107.86395263671875,
+        1269.162109375,
+        719.9526977539062
+      ],
+      "confidence": 0.5929364562034607
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:40:09",
+    "person": {
+      "bbox": [
+        605.3994140625,
+        138.1951904296875,
+        1279.8050537109375,
+        719.193115234375
+      ],
+      "confidence": 0.9230028390884399
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:40:09",
+    "person": {
+      "bbox": [
+        0.224365234375,
+        9.40380859375,
+        558.880859375,
+        720.0
+      ],
+      "confidence": 0.8216500282287598
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:40:14",
+    "person": {
+      "bbox": [
+        754.581787109375,
+        214.61016845703125,
+        1280.0,
+        719.5999755859375
+      ],
+      "confidence": 0.9381222128868103
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:40:19",
+    "person": {
+      "bbox": [
+        753.99267578125,
+        195.67974853515625,
+        1279.8599853515625,
+        719.8477783203125
+      ],
+      "confidence": 0.9434430599212646
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:40:19",
+    "person": {
+      "bbox": [
+        0.023895263671875,
+        59.791015625,
+        415.7369689941406,
+        718.1920166015625
+      ],
+      "confidence": 0.8560307025909424
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": true,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  },
+  {
+    "timestamp": "2025-12-23 14:40:24",
+    "person": {
+      "bbox": [
+        0.8292236328125,
+        0.0,
+        917.8707275390625,
+        718.7293090820312
+      ],
+      "confidence": 0.8701061606407166
+    },
+    "ppe_status": {
+      "Hardhat": false,
+      "Mask": false,
+      "Safety Vest": false,
+      "NO-Hardhat": false,
+      "NO-Mask": true,
+      "NO-Safety Vest": true
+    },
+    "compliance": {
+      "has_hardhat": false,
+      "has_mask": false,
+      "has_safety_vest": false,
+      "is_compliant": false
+    }
+  }
+]
